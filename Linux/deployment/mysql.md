@@ -12,7 +12,7 @@
 
 使用yum install进行安装
 
-### 启动SQL并配置开机自启动
+### 启动SQL服务并配置开机自启动
 
 ## 配置SQL
 
@@ -31,4 +31,3 @@ pCfsgL!sl7lG
 ### 检查端口
 
 netstat -anp | grep 3306
-
